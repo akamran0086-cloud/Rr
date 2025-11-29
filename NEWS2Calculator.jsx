@@ -1,0 +1,1 @@
+export default function NEWS2Calculator(){ return <div className='p-4 bg-slate-800 rounded-xl'>NEWS2</div> }

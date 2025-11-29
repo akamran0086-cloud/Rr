@@ -1,0 +1,1 @@
+export function calculateAnionGap(na,cl,hco3){ return Number(na)-(Number(cl)+Number(hco3)); }

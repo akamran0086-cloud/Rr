@@ -1,0 +1,1 @@
+export function calculateNEWS2(){ return 0 }

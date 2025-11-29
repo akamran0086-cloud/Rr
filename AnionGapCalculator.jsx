@@ -1,0 +1,1 @@
+export default function AnionGapCalculator(){ return <div className='p-4 bg-slate-800 rounded-xl'>AG</div> }

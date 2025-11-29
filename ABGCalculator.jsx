@@ -1,0 +1,1 @@
+export default function ABGCalculator(){ return <div className='p-4 bg-slate-800 rounded-xl'>ABG</div> }
